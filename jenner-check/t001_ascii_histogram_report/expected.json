@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T00:51:31Z",
+  "_captured_run_id": "r_9f0c032a69ee48a7a94235e1c09e35a8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote have (6 rows, 3 columns).",
+    "NOTE: FORMAT $ryt defined (1 ranges).",
+    "NOTE: FORMAT $lms defined (1 ranges).",
+    "NOTE: PROC REPORT output 6 observations with 6 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

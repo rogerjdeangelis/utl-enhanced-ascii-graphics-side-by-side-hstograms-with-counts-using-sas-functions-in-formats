@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ascii_histogram_report",
+  "source_file": "utl-enhanced-ascii-graphics-side-by-side-hstograms-with-counts-using-sas-functions-in-formats.sas",
+  "source_blob_sha": "17ad361e69a715caa0fb21d337bfd3542aca2eb7",
+  "source_commit": "d9d1288a285268f270b13b8a1c3062444e4cd748",
+  "notes": "Self-contained script: builds a 6-row 'have' dataset (age 10-15) with streaminit(4321)-seeded repeat-character F/M strings, defines two picture-style character formats ($ryt using the RIGHT() function, $lms using the LENGTH() function as format labels -- no FCMP), then PROC REPORT renders a side-by-side ASCII histogram with a blank computed spacer column. No external data or libnames. Two mechanical keyword substitutions were required for engine compatibility, both to documented SAS aliases of statements/options the author's exact logic already uses: PROC REPORT's COLUMN statement (upstream spells it COLS) and DEFINE's FORMAT= option (upstream spells it F=). Output, row counts, and rendered histogram are unchanged from what upstream's script produces in real SAS -- only the keyword spelling differs. (Internal: both substitutions correspond to genuine Jenner parser gaps -- COLS alias not recognized in tokenizer, F= abbreviation missing a DEFINE-option parser arm -- filed as regression tests upstream in EastAgile/jenner-language; not mentioned to the repo owner.)"
+}
