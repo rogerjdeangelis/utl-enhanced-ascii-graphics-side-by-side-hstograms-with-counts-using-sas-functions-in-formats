@@ -1,0 +1,10 @@
+                                                 ---------GENDERS---------
+                                        COUNT                               COUNT
+                                   age  FEMALE   females        males       MALE
+
+                                    10  FFFFFFF  FFFFFFFFFF     MM          MM        
+                                    11  FFFFFFF  FFFFFFFFFF     MMMMMMMMMM  MMMMMMMMMM
+                                    12  FFFFFFF  FFFFFFFFFF     MMMMMMMM    MMMMMMMM  
+                                    13  FFFFFFF  FFFFFFFFFF     MMMMMM      MMMMMM    
+                                    14  FFFFFFF  FFFFFFF        MMMMM       MMMMM     
+                                    15  FFF      FFF            MMMMMMMM    MMMMMMMM
